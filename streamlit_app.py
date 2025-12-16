@@ -45,7 +45,7 @@ section = st.selectbox("اختر الجزء الذي تريد تدقيقه:", li
 
 user_text = st.text_area("اكتب النص هنا:", height=200, placeholder="ألصق نص المقدمة أو المشكلة هنا...")
 
-if st.button("✨ اطلب مساعدة الذكاء الاصطناعي"):
+if st.button("✨ مراجعة النص"):
     if not user_text or len(user_text) < 20:
         st.warning("⚠️ الرجاء كتابة نص كافٍ (20 حرفاً على الأقل).")
     else:
@@ -72,4 +72,5 @@ if st.button("✨ اطلب مساعدة الذكاء الاصطناعي"):
 
 # --- تذييل ---
 st.markdown("---")
+
 st.caption("تم التطوير بواسطة ABOFERAS - 2025")
